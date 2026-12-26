@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Nuclear Option modpack guide</title>
-<meta name="description" content="Every aircraft, weapon, ship and ground unit of a Nuclear Option modpack: what they cost, what they can do and what was changed for balance.">
+<title>Maximum Yield, a Nuclear Option modpack</title>
+<meta name="description" content="Every aircraft, weapon, ship and ground unit of Maximum Yield, a Nuclear Option modpack: what they cost, what they can do and what was changed for balance.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
@@ -60,7 +60,7 @@ dialog .top{display:flex;justify-content:space-between;gap:12px;align-items:star
 @media(prefers-reduced-motion:no-preference){.chip{transition:background .12s}}
 footer{color:var(--dim);padding:0 max(16px,calc(50vw - 640px)) 90px}
 </style></head><body>
-<header><h1>Modpack guide</h1><p id="lead"></p><nav role="tablist" id="tabs"></nav></header>
+<header><h1>Maximum Yield</h1><p id="lead"></p><nav role="tablist" id="tabs"></nav></header>
 <main id="main"></main>
 <footer><p>Unofficial fan page. Nuclear Option belongs to Shockfront Studios, and each mod to its author. The mods are not hosted here.</p></footer>
 <div id="tray" hidden><span id="picked"></span><button class="btn go" id="docompare">Compare</button><button class="btn" id="clearpick">Clear</button></div>
@@ -208,7 +208,7 @@ addEventListener('input',e=>{const t=e.target,s=S.f[S.tab],d=t.dataset;
 const route=()=>{const h=location.hash.slice(1);S.tab=V[h]?h:'aircraft';draw()};
 addEventListener('hashchange',route);
 let wide=0;const seenSize=new ResizeObserver(()=>{if(innerWidth!=wide){wide=innerWidth;ladder()}});seenSize.observe(document.body);
-$('lead').textContent=`${D.aircraft.length} aircraft, ${D.weapons.filter(w=>!minor(w)).length} missiles, bombs and drones, ${D.ships.length} ships and ${D.vehicles.length} ground units: what they cost, what they can do and what we changed.`;
+$('lead').textContent=`Guide to the Nuclear Option modpack: ${D.aircraft.length} aircraft, ${D.weapons.filter(w=>!minor(w)).length} missiles, bombs and drones, ${D.ships.length} ships and ${D.vehicles.length} ground units, with what they cost, what they can do and what we changed.`;
 const start=o=>{if(o?.f)Object.assign(S,o);route()};
 window.claude?.hot?.snapshot?.(()=>({pick:S.pick,f:S.f}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);

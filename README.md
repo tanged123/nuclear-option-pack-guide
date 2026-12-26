@@ -1,6 +1,6 @@
-# Nuclear Option modpack guide
+# Maximum Yield, a Nuclear Option modpack
 
-An interactive page about one Nuclear Option modpack: every aircraft, weapon, ship and ground unit, what they cost, what
+An interactive guide to the modpack: every aircraft, weapon, ship and ground unit, what they cost, what
 they can do, and what was changed for balance and why.
 
 **Open it:** https://tanged123.github.io/nuclear-option-pack-guide/
