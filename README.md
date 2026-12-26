@@ -1,11 +1,6 @@
-# Maximum Yield, a Nuclear Option modpack
+# The Maximum Yield guide has moved
 
-An interactive guide to the modpack: every aircraft, weapon, ship and ground unit, what they cost, what
-they can do, and what was changed for balance and why.
+**Open it:** https://tanged123.github.io/maximum-yield/
 
-**Open it:** https://tanged123.github.io/nuclear-option-pack-guide/
-
-The whole page is `index.html`. It is generated, so edits made here are overwritten by the next update.
-
-This is an unofficial fan page. Nuclear Option belongs to Shockfront Studios, and each mod to its author. The mods are not
-hosted here; the page links to each mod's own page where it has one.
+It is now built and published from [maximum-yield](https://github.com/tanged123/maximum-yield), together with the rest of our own work
+on the modpack. The page here only forwards old links to the new address.
